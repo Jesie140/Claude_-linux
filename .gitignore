@@ -1,0 +1,7 @@
+node_modules/
+*.deb
+*.rpm
+*.tar.gz
+*.log
+.env
+credentials.enc

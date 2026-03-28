@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Claude Code
+Comment=AI-powered coding assistant by Anthropic
+Exec=claude %U
+Icon=claude-code
+Terminal=true
+Type=Application
+Categories=Development;IDE;
+Keywords=ai;claude;anthropic;code;programming;
+StartupNotify=false
+MimeType=inode/directory;

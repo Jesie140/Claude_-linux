@@ -1,0 +1,38 @@
+{
+  "name": "claude-code-linux",
+  "version": "1.0.0",
+  "description": "Claude Code CLI - Linux support module for Anthropic's Claude Code",
+  "main": "src/index.js",
+  "bin": {
+    "claude": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/run-tests.js",
+    "install-linux": "bash scripts/install.sh",
+    "uninstall-linux": "bash scripts/uninstall.sh",
+    "build-deb": "bash packaging/build-deb.sh",
+    "build-rpm": "bash packaging/build-rpm.sh",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "ai",
+    "cli",
+    "linux"
+  ],
+  "author": "Anthropic",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
